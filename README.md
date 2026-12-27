@@ -221,15 +221,4 @@ python main.py
 python -m unittest discover -s tests -v
 ```
 
----
-
-## Roteiro de Vídeo (YouTube — até 3 minutos)
-
-Use este roteiro enxuto para apresentar o funcionamento do aplicativo, a modelagem UML e os testes dentro de **2 min 45 s a 3 min**:
-
-| Tempo | Bloco | O que mostrar e falar |
-| :--- | :--- | :--- |
-| **0:00 – 0:25** | **Abertura e Objetivo** | Mostre o título e a estrutura de pastas (`models`, `services`, `ui`, `tests`, `docs`). Explique que o projeto é um **Gestor de Tarefas e Estudos** feito em Python puro com `Tkinter` para demonstrar os 5 pilares/relações de POO. |
-| **0:25 – 1:15** | **Demonstração do App (`python main.py`)** | Rode `python main.py`. Mostre os dados iniciais carregados, crie uma **Nova Tarefa** ou **Sessão de Estudo** (Pomodoro + revisão), abra **Subtarefas** para adicionar/concluir itens e mostrar o recálculo imediato de tempo. Aplique filtros (Disciplina, Tipo, Apenas pendentes) e abra **Relatório** para visualizar e salvar em `.txt`. |
-| **1:15 – 2:20** | **Arquitetura POO e UML (`docs/uml.md`)** | Exiba o diagrama Mermaid no `README.md` / `docs/uml.md` e faça um tour rápido pelo código: **(1) Herança & Polimorfismo** (`Atividade` abstrata -> `Tarefa` e `SessaoEstudo` sobrescrevendo `calcular_tempo_estimado()` e `resumo()`); **(2) Composição** (`Atividade` cria e destrói `Subtarefa`); **(3) Associação** (remover `Disciplina` preserva atividades com `disciplina = None`); **(4) Dependência** (`GestorAtividades` recebe `ExportadorRelatorio` apenas por parâmetro). |
-| **2:20 – 2:55** | **Testes Automatizados e Encerramento** | Rode `python -m unittest discover -s tests -v` no terminal mostrando todos os testes passando (incluindo herança, polimorfismo, composição, associação, dependência e smoke test da GUI). Finalize destacando que a separação em camadas mantém a lógica de negócio 100% independente da interface gráfica. |
+--
